@@ -1,0 +1,18 @@
+{
+  "model_version": "centroid-b0728fd1bd9f",
+  "dataset_version": "b0728fd1bd9f",
+  "algorithm": "nearest_class_centroid",
+  "centroids": {
+    "good": [
+      0.8125,
+      0.13
+    ],
+    "defect": [
+      0.315,
+      0.7625
+    ]
+  },
+  "review_threshold": 0.35,
+  "feedback_destination": "review-queue.json -> next dataset version",
+  "rollback_target": "manual-inspection"
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" role="img" aria-label="Resultado de inspección de part-good-01">
+<rect width="100%" height="100%" fill="#f8fafc"/><circle cx="150" cy="155" r="90" fill="rgb(207,207,207)" stroke="#0f172a" stroke-width="8"/>
+<text x="280" y="105" font-family="Arial" font-size="24" font-weight="700">part-good-01</text>
+<text x="280" y="155" font-family="Arial" font-size="22">good</text>
+<text x="280" y="200" font-family="Arial" font-size="20">confianza 0.99</text></svg>

@@ -1,0 +1,23 @@
+[
+  {
+    "part_id": "part-good-01",
+    "prediction": "good",
+    "confidence": 0.9938,
+    "needs_review": false,
+    "evidence": "evidence/part-good-01.svg"
+  },
+  {
+    "part_id": "part-defect-01",
+    "prediction": "defect",
+    "confidence": 0.9154,
+    "needs_review": false,
+    "evidence": "evidence/part-defect-01.svg"
+  },
+  {
+    "part_id": "part-review-01",
+    "prediction": "defect",
+    "confidence": 0.0284,
+    "needs_review": true,
+    "evidence": "evidence/part-review-01.svg"
+  }
+]

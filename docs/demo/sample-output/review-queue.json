@@ -1,0 +1,11 @@
+[
+  {
+    "part_id": "part-review-01",
+    "prediction": "defect",
+    "confidence": 0.0284,
+    "needs_review": true,
+    "evidence": "evidence/part-review-01.svg",
+    "review_status": "PENDING",
+    "human_label": null
+  }
+]
