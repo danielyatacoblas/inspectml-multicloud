@@ -7,10 +7,10 @@ name = "inspectml-multicloud"
 version = "0.1.0"
 description = "Inspección visual con revisión humana y ciclo MLOps"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = ["fastapi>=0.116,<1", "uvicorn[standard]>=0.35,<1"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.4,<9", "ruff>=0.12,<1"]
+dev = ["pytest>=8.4,<9", "ruff>=0.12,<1", "httpx>=0.28,<1"]
 
 [project.scripts]
 inspectml = "inspectml.__main__:main"
