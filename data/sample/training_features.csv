@@ -1,0 +1,9 @@
+sample_id,mean_brightness,edge_density,label
+train-001,0.82,0.12,good
+train-002,0.78,0.16,good
+train-003,0.85,0.10,good
+train-004,0.80,0.14,good
+train-005,0.32,0.75,defect
+train-006,0.28,0.82,defect
+train-007,0.36,0.70,defect
+train-008,0.30,0.78,defect

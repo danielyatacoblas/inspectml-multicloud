@@ -1,0 +1,4 @@
+part_id,mean_brightness,edge_density
+part-good-01,0.81,0.13
+part-defect-01,0.29,0.79
+part-review-01,0.55,0.45

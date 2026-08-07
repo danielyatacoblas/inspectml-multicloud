@@ -1,0 +1,47 @@
+{
+  "title": "InspectML",
+  "flows": {
+    "portable": [
+      "Piezas e imágenes",
+      "Extraer features",
+      "Clasificar",
+      "Medir confianza",
+      "Revisar",
+      "Reentrenar",
+      "Decisión y review queue"
+    ],
+    "local": [
+      "Synthetic fixtures",
+      "Python · InspectML",
+      "Contract tests",
+      "Local artifacts"
+    ],
+    "aws": [
+      "Imágenes",
+      "S3",
+      "SageMaker Training",
+      "Model Registry",
+      "Async inference",
+      "Review queue",
+      "Retraining"
+    ],
+    "gcp": [
+      "Imágenes",
+      "Cloud Storage",
+      "Vertex Training",
+      "Model Registry",
+      "Batch / endpoint",
+      "Review queue",
+      "Retraining"
+    ],
+    "azure": [
+      "Imágenes",
+      "Blob Storage",
+      "Azure ML Training",
+      "Model Registry",
+      "Managed endpoint",
+      "Review queue",
+      "Retraining"
+    ]
+  }
+}
